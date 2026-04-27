@@ -22,3 +22,10 @@
 # virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml
 hs_err_pid*
 replay_pid*
+
+# 機密設定檔（含真實 token / chat ID，不可上傳）
+run.bat
+run.ps1
+.env
+*.local.bat
+*.local.ps1
